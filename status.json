@@ -101,6 +101,17 @@
         "published_at": "2026-10-20T11:04:48",
         "url": "https://zimmer-4.github.io/kas/er.html"
       }
+    },
+    "2026-11": {
+      "cockpit": {
+        "published_at": "2026-12-08T17:41:26",
+        "url": "https://zimmer-4.github.io/kas/cockpit.html"
+      },
+      "note": "",
+      "er": {
+        "published_at": "2026-12-08T17:41:32",
+        "url": "https://zimmer-4.github.io/kas/er.html"
+      }
     }
   },
   "kon": {
