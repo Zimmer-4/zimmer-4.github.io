@@ -161,13 +161,17 @@
     },
     "2026-11": {
       "cockpit": {
-        "published_at": "2026-12-11T08:10:40",
+        "published_at": "2026-12-11T08:21:24",
         "url": "https://zimmer-4.github.io/kon/cockpit.html"
       },
       "note": "",
       "er": {
-        "published_at": "2026-12-11T08:10:45",
+        "published_at": "2026-12-11T08:21:29",
         "url": "https://zimmer-4.github.io/kon/er.html"
+      },
+      "budget": {
+        "published_at": "2026-12-11T08:21:35",
+        "url": "https://zimmer-4.github.io/kon/budget.html"
       }
     }
   }
