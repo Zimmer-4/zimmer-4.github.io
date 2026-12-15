@@ -55,6 +55,21 @@
         "published_at": "2026-10-19T12:12:31",
         "url": "https://zimmer-4.github.io/zgg/bereiche.html"
       }
+    },
+    "2026-11": {
+      "cockpit": {
+        "published_at": "2026-12-15T15:55:54",
+        "url": "https://zimmer-4.github.io/zgg/cockpit.html"
+      },
+      "note": "",
+      "er": {
+        "published_at": "2026-12-15T15:56:03",
+        "url": "https://zimmer-4.github.io/zgg/er.html"
+      },
+      "bereiche": {
+        "published_at": "2026-12-15T15:56:10",
+        "url": "https://zimmer-4.github.io/zgg/bereiche.html"
+      }
     }
   },
   "kas": {
